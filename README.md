@@ -13,3 +13,6 @@ A Medical AI system classifying ocular fundus images into **Normal, Cataract, Gl
 ### 1. Installation
 ```bash
 pip install -r requirements.txt
+
+## 📸 Application Demo
+![Demo](demo_screenshot.png)
